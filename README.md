@@ -346,7 +346,7 @@ A sequência proposta é:
 FUNÇÃO avaliar_ativo(ativo, leituras, alarmes, historico):
     SE cadastro_incompleto(ativo) OU dados_desatualizados(leituras):
         RETORNAR status = "INDETERMINADO",
-                 acao = "VALIDAR TELEMETRIA / INSPECIONAR"
+                 acao = "VALIDAR E INSPECIONAR TELEMETRIA"
 
     subindices = normalizar_por_tipo_de_ativo(leituras, alarmes, historico)
     isa = 0.30 * D + 0.25 * P + 0.20 * A + 0.15 * C + 0.10 * M
