@@ -461,7 +461,7 @@ O primeiro caso ilustra a questão central do desafio: não basta ordenar pelo v
 |---|---|---|
 | Normal + rotina | Monitorar e manter plano preventivo | ISA, ausência de alarmes críticos, tendência estável e data da última inspeção |
 | Atenção + programável | Aumentar frequência de monitoramento e incluir em inspeção | Subíndice com pior nota, códigos de alarme, reincidência e tendência |
-| Atenção + alto/imediato | Inspeção prioritária e avaliação de contingência | ISA, criticidade, queda mensal, falta de redundância e impacto do trecho |
+| Atenção + alto | Inspeção prioritária e avaliação de contingência | ISA, criticidade, queda mensal, falta de redundância e impacto do trecho |
 | Crítica + qualquer risco | Validar no CCO e abrir atendimento de manutenção | Alarme crítico, parâmetro fora de limite, indisponibilidade e histórico |
 | Dados insuficientes | Não classificar como normal; verificar telemetria e confirmar condição em campo | Horário da última leitura, campos ausentes e origem do dado |
 
