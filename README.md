@@ -4,7 +4,7 @@
 
 
 
-## 1. Identificação da equipe
+# 1. Identificação da equipe
 ### Integrantes
 Equipe:Nexus
 
@@ -21,7 +21,7 @@ Equipe:Nexus
 
 ---
 
-## 2. Resumo executivo
+# 2. Resumo executivo
 
 A operação de uma rodovia depende de diversos ativos tecnológicos que precisam funcionar de forma coordenada. Câmeras de CFTV (Circuito Fechado de Televisão) permitem observar o tráfego e ocorrências; painéis de mensagens variáveis (PMV) divulgam alertas aos motoristas; sensores de tráfego (SAT) fornecem dados de volume e velocidade; estações meteorológicas acompanham condições ambientais; e dispositivos de comunicação de emergência aproximam o usuário do Centro de Controle Operacional (CCO).
 
@@ -33,7 +33,7 @@ A proposta parte de fontes públicas verificáveis. A ANTT disponibiliza cadastr
 
 **Limite importante da pesquisa:** os cadastros públicos identificam equipamentos e suas características de localização ou situação, mas não equivalem a uma base completa de telemetria em tempo real, falhas, alarmes, disponibilidade ou ordens de serviço de cada ativo. Por isso, os exemplos de alarmes, horas de funcionamento, notas de saúde e históricos mensais apresentados neste documento são **simulados**, criados exclusivamente para demonstrar o funcionamento da proposta.
 
-## 3. Contexto, problema e oportunidade
+# 3. Contexto, problema e oportunidade
 
 ### - Por que a condição dos ativos importa
 
