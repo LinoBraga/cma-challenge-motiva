@@ -340,6 +340,10 @@ A sequência proposta é:
 6. combinar a classificação com tendência e criticidade;
 7. gerar recomendação explicável e registrar a versão da regra, os dados utilizados e a decisão do responsável.
 
+A imagem que identifica pode ser visualizada abaixo:
+
+![Fluxograma de classificação dos equipamentos](docs/diagramas/fluxograma-classificacao.png)
+
 ### 5.4.6 Pseudocódigo da classificação
 
 ```text
