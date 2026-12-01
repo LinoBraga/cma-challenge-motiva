@@ -383,6 +383,15 @@ Esse pseudocódigo descreve a lógica conceitual de forma resumida da questão a
 
 A arquitetura proposta separa aquisição, qualidade, armazenamento, processamento e apresentação. Essa divisão permite substituir uma fonte de dados sem reescrever todo o sistema e facilita a auditoria das decisões.
 
+### 6.1.1 Representação visual da arquitetura
+
+A Figura 1 apresenta a arquitetura proposta para o Centro de
+Monitoramento e Avaliação (CMA), demonstrando o fluxo de informações
+desde a aquisição dos dados dos equipamentos rodoviários até a geração
+de indicadores, classificações e recomendações de manutenção.
+
+![Arquitetura do CMA](docs/diagramas/arquitetura-cma.png)
+
 
 ### Camada 1 — Aquisição e integração
 
