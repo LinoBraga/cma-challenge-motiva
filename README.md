@@ -75,7 +75,7 @@ A proposta segue uma visão de gestão de ativos ao longo do ciclo de vida, alin
 
 ## - Principais equipamentos rodoviários:
 
-### 4.1 Câmeras de CFTV
+## 4.1 Frente 1 — Opção A: Análise de equipamentos rodoviários
 
 **Função operacional.** Captar imagens do trecho, permitir acompanhamento visual do fluxo, apoiar a confirmação de acidentes, veículos parados, objetos na pista, obras, filas e outras ocorrências. As imagens são encaminhadas ao CCO para avaliação e resposta. A Resolução ANTT nº 6.000/2022 descreve o sistema de CFTV conectado ao sistema operacional da rodovia e estabelece características mínimas para as câmeras previstas na norma, incluindo alta definição, operação noturna e movimentação de visualização. [1]
 
@@ -195,7 +195,7 @@ A Siemens descreve o Senseye como uma solução de manutenção preditiva apoiad
 
 # 5. Frente 2 — Base técnica e organização dos dados
 
-## 5.1 Princípios de organização
+## 5.1 Frente 2 — Opção A: Estruturação dos dados
 
 O cadastro deve separar informações relativamente estáveis do equipamento dos registros que mudam ao longo do tempo. Fabricante, modelo e localização pertencem ao cadastro; alarmes, leituras e ordens de serviço pertencem ao histórico. Essa separação evita sobrescrever eventos antigos e permite reconstruir a condição do ativo em qualquer data.
 
